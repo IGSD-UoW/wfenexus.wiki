@@ -1,5 +1,9 @@
 Welcome to the wfenexus wiki!
 
+## List of Boards
+
+* [Slupsk](https://github.com/IGSD-UoW/wfenexus/projects/1)
+
 ## List of workshops' minutes
 
 * [Slupsk (23/03/2021)](2021_03_23_workshop_Slupsk)
