@@ -6,4 +6,4 @@ Welcome to the wfenexus wiki!
 
 ## Other meetings
 
-* Tool for Slupsk and Tulcea
+* [Tool for Slupsk and Tulcea (05/05/2021)](meeting_tool_2021_05_05)
