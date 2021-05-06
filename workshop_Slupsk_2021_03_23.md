@@ -11,16 +11,17 @@ Date: 23/03/2021
 
 ## Minute
 
-Grant led the workshop in which we defined a narrative answering the stakeholders' needs (related to healthy food) as well as the CI's needs (related to WFE nexus), identified a series of required datasets that would be needed to meet those needs, and, lastly, identified gaps in the current datasets.
+Grant led the workshop in which we defined a narrative answering the stakeholders' needs (related to healthy food) as well as the CI's needs (related to WFE nexus), identified a series of required datasets that would be needed to meet those needs, and, lastly, identified gaps in the current datasets. There was a slight shift in the narrative, emphasizing the effects of food choices not only on children but on the environment.
+
 IGSD team briefly presented the [Water footprint dataset](https://waterfootprint.org/en/resources/waterstat/product-water-footprint-statistics/) they may be using.
 
 PZR team committed themselves to explore the possibility of getting some of the missing data.
 
 ## User stories
 
-* [As a parent I want my children to eat food that is good for them](https://github.com/IGSD-UoW/wfenexus_test/issues/1)
-* As a parent I want my children to eat food that is good for the environment
-* ~[As a Headmaster, I want to be sure that my menus comply with health regulations](https://github.com/IGSD-UoW/wfenexus_test/issues/7)~
+* [As a parent I want my children to eat food that is good for them](https://github.com/IGSD-UoW/wfenexus/issues/2)
+* [As a parent I want my children to eat food that is good for the environment](https://github.com/IGSD-UoW/wfenexus/issues/3)
+* ~[As a Headmaster, I want to be sure that my menus comply with health regulations](https://github.com/IGSD-UoW/wfenexus/issues/4)~
 
 ## Required data
 
